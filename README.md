@@ -1,5 +1,6 @@
 # Student Employee Cybersecurity Onboarding Training
 
+- Actual website: https://cyber-security-ebed.vercel.app/training.html
 - GitHub: https://github.com/shuos-hci/ebed_cybersecurity
 - Vercel project: https://vercel.com/shuo-is-the-best/ebed_cybersecurity
 - Production: https://ebedcybersecurity.vercel.app/
